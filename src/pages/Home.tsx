@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 import "./Home.css";
-import { teamTranslations } from "../constants/constants";
 import { getPartidas, getTimes } from "../services/apiService";
 
 import { type PartidaComNomes } from "../types/match";
